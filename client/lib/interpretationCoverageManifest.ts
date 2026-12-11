@@ -684,8 +684,6 @@ export const SAVED_CHART_BODY_CONTRACT = {
 export const KNOWN_CONFORMANCE_FOLLOW_UPS = [
   "product-epoch-undecided",
   "future-birth-date-policy",
-  "rising-sign-doctrine-test-pattern-narrowing",
-  "benchmark-meta-commentary-cleanup",
 ] as const;
 
 export type EditorialAcceptanceEvidence = {

@@ -81,7 +81,7 @@ const HOUSE_ANGLE_EQUIVALENCE_PATTERNS = [
     String.raw`\b${ANGLE_NAME}\s+(?:is|equals|is\s+identical\s+to|is\s+the\s+same\s+as|is\s+also\s+called|,?\s+or)\s+(?:the\s+)?${NUMBERED_HOUSE}\b`,
     'i'
   ),
-  /\b1st\s+House\s*(?:\(\s*(?:the\s+)?rising\s+sign\s*\)|(?:is|equals|is\s+identical\s+to|is\s+the\s+same\s+as|is\s+also\s+called|,?\s+or)\s+(?:the\s+)?rising\s+sign\b)/i,
+  /\b1st\s+House\s*(?:\(\s*(?:the\s+)?rising\s+sign\s*\)|(?:is|equals|is\s+identical\s+to|is\s+the\s+same\s+as|is\s+also\s+called|,?\s+or)\s+(?:the\s+)?rising\s+sign\b(?!['’]s))/i,
   /\b(?:the\s+)?rising\s+sign\s+(?:is|equals|is\s+identical\s+to|is\s+the\s+same\s+as|is\s+also\s+called|,?\s+or)\s+(?:the\s+)?1st\s+House\b/i,
 ]
 
@@ -129,6 +129,27 @@ function expectNoLiteralHouseRulership(
 }
 
 describe('Whole Sign interpretation doctrine', () => {
+  it.each([
+    "The 1st House is the rising sign's full thirty-degree span; the Ascendant is a point within it.",
+    'The 1st House is the rising sign’s full span, while the Ascendant is its exact rising degree.',
+    'The rising sign occupies the 1st House; the Ascendant marks a degree within that sign.',
+  ])('permits valid rising-sign explanations: %s', (text) => {
+    expectNoHouseAngleEquivalence(text)
+  })
+
+  it.each([
+    'The 1st House is the Ascendant.',
+    'The Ascendant is the 1st House.',
+    'The 7th House is the Descendant.',
+    'The 4th House is the IC.',
+    'The 10th House is the MC.',
+    'The 1st House is the rising sign.',
+  ])('rejects a literal house/angle or house/sign equivalence: %s', (text) => {
+    expect(
+      HOUSE_ANGLE_EQUIVALENCE_PATTERNS.some((pattern) => pattern.test(text))
+    ).toBe(true)
+  })
+
   it('scans every generic house meaning for house-angle equivalence', () => {
     Object.values(HOUSE_MEANINGS).forEach((meaning) => {
       expectNoHouseAngleEquivalence(combinedText(meaning))

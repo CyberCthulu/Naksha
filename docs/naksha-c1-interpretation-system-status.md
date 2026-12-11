@@ -1,6 +1,6 @@
 # Naksha C1 interpretation-system status
 
-Updated **22 November 2026 (Pacific)** on branch `ui/v2-redesign`. The C1.3D documentation baseline is `5ee0905f5452807c0509dbe8f10e419706f1ba9a`; the independently approved C1.4A dignity cleanup is committed as `214b2dbe995a829e3cc858e775b28008b5dbca1e`. C1.4B outer-planet sign calibration has independent editorial approval and awaits its final commit.
+Updated **22 November 2026 (Pacific)** on branch `ui/v2-redesign`. The C1.3D documentation baseline is `5ee0905f5452807c0509dbe8f10e419706f1ba9a`; C1.4A dignity cleanup is committed as `214b2dbe995a829e3cc858e775b28008b5dbca1e`, and C1.4B outer-planet sign calibration is committed as `869c789da92a4e7c15b6f3ee55e649ba9eb19bb7`. C1.4C doctrine and benchmark cleanup awaits independent review and commit.
 
 This document is the concise status and handoff for C1. The governing editorial doctrine remains [naksha-interpretation-standard.md](naksha-interpretation-standard.md). The canonical machine-readable coverage source is `client/lib/interpretationCoverageManifest.ts`; counts in this document summarize that contract rather than replace it.
 
@@ -10,7 +10,7 @@ C1 establishes the correctness boundary beneath Naksha's deterministic interpret
 
 `calculation → structured astrology data → curated interpretation → deterministic composition → UI`
 
-The completed work through C1.4B makes supported identities, physical reachability, content provenance, selection precision, fallback behavior, legacy-data boundaries, Daily prompt relevance, dignity-language integrity, and outer-planet sign context explicit and testable. It preserves the supported V1 astrology surfaces while removing false interpretive claims and selection errors.
+The completed work through C1.4B makes supported identities, physical reachability, content provenance, selection precision, fallback behavior, legacy-data boundaries, Daily prompt relevance, dignity-language integrity, and outer-planet sign context explicit and testable. C1.4C adds a narrower Whole Sign doctrine guard and a three-level outer-planet interpretation benchmark. These changes preserve the supported V1 astrology surfaces while removing false interpretive claims and selection errors.
 
 **Verdict:** the interpretation foundation is materially stronger and ready for the remaining narrow C1 exit work. C1 is not yet closed, and C2's broad prose rewrite should not start until the exit work listed below and the final capability-preservation audit pass.
 
@@ -46,6 +46,10 @@ After independent editorial acceptance, C1.4A replaced eight selective planet-si
 ### Outer-planet sign context (C1.4B)
 
 After independent editorial review, C1.4B calibrated all 36 Uranus, Neptune, and Pluto sign records as shared or generational symbolism. The revised readings retain sign-specific mechanisms and constructive and difficult expressions while avoiding unsupported individual biography or destiny. House placement and supported aspects remain the evidence that can locate or qualify a shared sign theme more personally. This doctrinal correction does not accept the complete natal reading, its current composition, or all 36 entries as final C2/C4 editorial content.
+
+### Doctrine and benchmark cleanup (C1.4C)
+
+C1.4C narrows the rising-sign test so a valid statement about the first Whole Sign house spanning the rising sign is not mistaken for identity with the exact Ascendant point. Explicit positive and negative examples still protect the Ascendant, Descendant, IC, and MC distinctions. The interpretation standard now separates sample readings from explanations of why they work and includes a synthetic Pluto-in-Aquarius evidence ladder: sign alone, sign plus eleventh Whole Sign house, then a square to a natal Moon. This is an editorial benchmark, not a change to runtime composition or accepted-cell status.
 
 ### Calculation-derived reachability
 
@@ -197,12 +201,7 @@ The next phases should add interpretation, not padding. Longer prose is warrante
 
 ## Remaining C1 exit work
 
-C1 should close only after these narrow tasks are complete:
-
-1. **C1.4C outer-planet evidence-ladder benchmark.** Show the difference between sign alone, sign plus house, and an aspect to a personal natal planet before using the benchmark for C2 authoring.
-2. **Rising-sign doctrine-test cleanup.** Narrow the known overbroad test pattern before rising-sign content work.
-3. **Benchmark cleanup.** Remove reviewer/meta commentary from authoring benchmarks while retaining the doctrine they establish.
-4. **Final capability-preservation audit.** Exhaustively verify planet-sign, planet-house, house-sign, natal, Sky Now, Daily, Weekly, prompts, practices, generated charts, and canonical saved charts against the committed contract.
+C1 should close only after C1.4C is reviewed and committed and **C1.5 final capability-preservation audit** exhaustively verifies planet-sign, planet-house, house-sign, natal, Sky Now, Daily, Weekly, prompts, practices, generated charts, and canonical saved charts against the committed contract.
 
 The product-supported astrology epoch and future-birth-date policy also remain explicit product/conformance decisions. They should not be inferred from the civil-year parser envelope.
 
@@ -237,5 +236,7 @@ The committed C1.3D checkpoint passes:
 The independently accepted C1.4A checkpoint passes **78 Jest suites / 992 tests**, TypeScript, ESLint, and `git diff --check`. Its 120 canonical planet-sign lookups remain nonblank.
 
 The independently reviewed C1.4B calibration retains **36/36** outer-planet and **120/120** canonical planet-sign short and long readings. The final uncommitted C1.4B diff passes **78 Jest suites / 994 tests**, TypeScript, ESLint, and `git diff --check`.
+
+The uncommitted C1.4C doctrine and benchmark diff passes **78 Jest suites / 1,003 tests**, TypeScript, ESLint, and `git diff --check`. Its nine new examples distinguish valid rising-sign wording from literal house/angle and house/sign equivalences; no interpretation content or calculation path changed.
 
 This proves structural and behavioral integrity. It does not prove editorial acceptance. The manifest currently contains no accepted-cell evidence; later human review must move content to `accepted` deliberately.

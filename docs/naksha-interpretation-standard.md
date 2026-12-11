@@ -66,6 +66,8 @@ Signs, houses, and angles are distinct. A sign is a thirty-degree zodiacal secti
 
 Under Naksha’s Whole Sign calculation, **the sign occupying the first Whole Sign house is the rising sign; the Ascendant is the exact zodiacal point within that sign.** The entire rising sign forms the first house, and each following sign forms the next house. The Descendant is the exact opposite point within the seventh Whole Sign house. The MC and IC are exact points that may fall in houses other than the tenth and fourth.
 
+It is accurate to say that the first Whole Sign house spans the rising sign’s full thirty degrees. That describes the sign and house relationship, not an identity between the house and the Ascendant point.
+
 Therefore:
 
 - the first house must not be labeled “the Ascendant”;
@@ -403,7 +405,7 @@ Repeated structures such as “the challenge is,” “at your best,” “the w
 
 ## 11. Benchmark examples
 
-These are standard-setting samples, not a replacement lexicon and not approved shipping copy. “Bad” examples illustrate failure modes. “Good” examples show the required reasoning movement.
+These are synthetic, standard-setting samples rather than shipping lexicon copy. The quoted “Bad” and “Good” passages are examples; notes labeled “Why it works” explain the editorial distinction outside the sample interpretation.
 
 ### 11.1 Moon–Saturn across aspects
 
@@ -417,7 +419,9 @@ These are standard-setting samples, not a replacement lexicon and not approved s
 
 **Trine — good:** “Feeling and steadiness can cooperate with little friction. Reliable routines, calm boundaries, or practical care may come naturally. Because this pattern is easy to rely on, the person may not notice when composure has become the only acceptable emotional language.”
 
-**Sextile — good:** “Emotional needs and practical steadiness can support one another when the opening is used. Naming a need may make it easier to create a workable plan or boundary, yet a person can miss the connection by waiting for support to organize itself. Unlike the trine’s readily available composure, the sextile’s compatibility becomes dependable through participation.”
+**Sextile — good:** “Emotional needs and practical steadiness can support one another when the opening is used. Naming a need may make it easier to create a workable plan or boundary, yet a person can miss the connection by waiting for support to organize itself. The connection becomes dependable through use.”
+
+**Why it works:** The planetary pair stays constant while the conjunction blends, the opposition polarizes, the square obstructs, the trine cooperates readily, and the sextile offers a connection that must be used.
 
 ### 11.2 Mercury–Neptune hard aspect
 
@@ -425,7 +429,7 @@ These are standard-setting samples, not a replacement lexicon and not approved s
 
 **Good, square:** “Mercury’s need to name, sort, and verify can be interrupted by Neptune’s images, impressions, and porous boundaries. An idea may feel convincing before its details hold together, or precise language may seem to flatten something subtle. The constructive move is to let imagination generate possibilities and then check facts in a separate pass.”
 
-This differs from an opposition, which should emphasize polarized positions such as fact versus impression, alternating trust and doubt, or meeting the unclaimed pole through another person.
+**Why it works:** The square makes verification and impression interfere. An opposition of this pair would instead emphasize polarized positions, such as alternating trust and doubt or meeting one pole through another person.
 
 ### 11.3 Venus–Mars relationship
 
@@ -449,9 +453,9 @@ This differs from an opposition, which should emphasize polarized positions such
 
 **Bad, Capricorn tenth house:** “Capricorn naturally rules the tenth house, so career success comes through ambition and discipline.”
 
-**Good:** “As a lighter house-style layer, Capricorn approaches the tenth house’s public responsibility and long-range contribution through structure, standards, and gradual proof. The person may prefer clear accountability or build credibility over time, while needing to notice when achievement becomes the only measure of authority. Planets occupying the tenth house would carry stronger individualized weight.”
+**Good:** “Capricorn approaches the tenth house’s public responsibility and long-range contribution through structure, standards, and gradual proof. The person may prefer clear accountability or build credibility over time, while needing to notice when achievement becomes the only measure of authority.”
 
-This does not claim that Capricorn rules the tenth house or that the tenth house is the MC.
+**Why it works:** This is a house-style reading, not a claim that Capricorn rules the tenth house or that the house is the MC. An occupying planet would add stronger individualized evidence.
 
 ### 11.7 Transit-to-natal
 
@@ -459,18 +463,29 @@ This does not claim that Capricorn rules the tenth house or that the tenth house
 
 **Good:** “Current pressure to act or answer quickly is pressing against the chart’s established way of thinking and communicating. The person may feel compelled to decide before all the information is in, speak more sharply than intended, or become productive by finally addressing a stalled conversation. A useful response is to identify the decision that actually needs action, then check one assumption before replying.”
 
-This is temporary and directional. It does not predict an argument, and it is not interchangeable with transiting Mercury square natal Mars.
+**Why it works:** The reading is temporary and directional. It does not predict an argument or interchange transiting Mars square natal Mercury with transiting Mercury square natal Mars.
 
-### 11.8 Future benchmark requirements
+### 11.8 Outer-planet evidence ladder
+
+**Synthetic interpretation benchmark, not an actual user chart:** Aries is rising, so Aquarius occupies the eleventh Whole Sign house and Taurus the second. Natal Pluto is at 2° Aquarius and the natal Moon is at 2° Taurus. Their longitudes are 90° apart: a supported square.
+
+**Level 1 — Pluto in Aquarius, sign alone:** “Pluto in Aquarius brings shared questions of power to groups, networks, and systems that promise freedom. New forms of participation can widen access, while the language of equality can also conceal who sets the rules and keeps control.”
+
+**Level 2 — Pluto in Aquarius, eleventh Whole Sign house:** “In the eleventh house, those questions have a more personal location in friendships, alliances, communities, and long-range hopes. The person may find that belonging offers both influence and pressure to accept unwritten rules, making it useful to notice who sets the terms of participation.”
+
+**Level 3 — Pluto in Aquarius, eleventh house, square natal Moon in Taurus:** “Pluto’s square to the natal Moon in Taurus can describe recurring friction between pressure to change group power and the Moon’s need for steady routines, trusted attachments, and material security. A person might keep an uneasy place in a group because it offers stability, or pull away when a shift in its rules feels threatening. Naming the specific need for safety and negotiating a boundary gives the tension more room than total loyalty or total withdrawal.”
+
+**Why the levels differ:** The sign alone supports a shared orientation, not an individual group history. The house locates that orientation in a life area without proving an emotional response. The square to a personal natal Moon adds a specific interaction and makes a possible security-versus-change tension more personal, while still not predicting any event.
+
+### 11.9 Future benchmark requirements
 
 Before the relevant rewrites begin, the standard’s benchmark set must add:
 
-- a C1.4C outer-planet evidence-ladder benchmark comparing sign alone, sign plus house, and an aspect to a personal natal planet;
 - a Sky Now collective reading;
 - a guest-chart reading with subject-safe language;
 - a fully composed Daily reading.
 
-C1.4C must establish the outer-planet evidence-ladder benchmark before benchmark-derived natal authoring. The other examples remain requirements for the relevant later C1–C3 work.
+The outer-planet evidence ladder is established above. The remaining examples are requirements for the relevant later C2–C3 work.
 
 ## 12. Rendering expectations
 
@@ -635,7 +650,7 @@ Legacy saved aspects may hydrate defensively, but natal interpretation requires 
 
 Daily prompt relevance follows the doctrine hierarchy: the transit mechanism is evaluated first, and a prompt strongly matched to multiple active mechanism sources leads. A complete prompt written for the exact active natal target may also lead before house context; generic aspect-only or transiting-planet-only matches need not. The exact active Whole Sign house then supplies the life-area context before broader single-primitive and background fallbacks.
 
-Known conformance work remains explicitly deferred: define the product epoch and reject future birth dates by the birth location's local civil date; narrow rising-sign doctrine-test patterns before rising-sign content work; and remove benchmark meta-commentary before benchmark-derived authoring. C1.4A completed dignity-language cleanup, and independently reviewed C1.4B completed the 36-record outer-planet sign calibration. Neither completion marks all natal readings editorially accepted.
+Known product/conformance decisions remain explicitly deferred: define the product epoch and reject future birth dates by the birth location's local civil date. C1.4A completed dignity-language cleanup; C1.4B completed the 36-record outer-planet sign calibration; C1.4C narrowed the rising-sign doctrine test and cleaned the benchmark examples. None of these completions marks all natal readings editorially accepted.
 
 ## 20. C1.2C contract-hardening clarifications
 

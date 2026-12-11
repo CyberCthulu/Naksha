@@ -766,12 +766,16 @@ describe("selection and prompt/practice contracts", () => {
     expect(KNOWN_CONFORMANCE_FOLLOW_UPS).not.toContain(
       "outer-planet-calibration",
     );
+    expect(KNOWN_CONFORMANCE_FOLLOW_UPS).not.toContain(
+      "rising-sign-doctrine-test-pattern-narrowing",
+    );
+    expect(KNOWN_CONFORMANCE_FOLLOW_UPS).not.toContain(
+      "benchmark-meta-commentary-cleanup",
+    );
     expect(KNOWN_CONFORMANCE_FOLLOW_UPS).toEqual(
       expect.arrayContaining([
         "product-epoch-undecided",
         "future-birth-date-policy",
-        "rising-sign-doctrine-test-pattern-narrowing",
-        "benchmark-meta-commentary-cleanup",
       ]),
     );
   });
